@@ -2,7 +2,6 @@
 
 The biomarker data on the ARCHITECT c8000 from the [CALIPER study](https://caliper.research.sickkids.ca/#/) are available:
 
-* Bilirubin (direct) in μmol/L
 * Bilirubin (total) in μmol/L
 * Calcium in mmol/L
 * Cholesterol in mmol/L
