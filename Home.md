@@ -8,7 +8,7 @@ runApp("app.R")
 ## References
 
 Rigby R.A. and Stasinopoulos D.M. (2005). Generalized additive models for location, scale and shape,(with discussion),
-  Appl. Statist., 54, part 3, pp 507-554, [10.1111/j.1467-9876.2005.00510.x]( https://doi.org/10.1111/j.1467-9876.2005.00510.x).
+  Appl. Statist., 54, part 3, pp 507-554, [10.1111/j.1467-9876.2005.00510.x](https://doi.org/10.1111/j.1467-9876.2005.00510.x).
 
 Rigby, Robert & Stasinopoulos, Dm & Heller, Gillian & De Bastiani, Fernanda. (2019). Distributions for Modeling Location, Scale, and Shape: Using GAMLSS in R. [10.1201/9780429298547](https://doi.org/10.1201/9780429298547). 
 
