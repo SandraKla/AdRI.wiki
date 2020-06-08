@@ -3,7 +3,6 @@
 * Methods
   * [LMS Method]()
   * [GAMLSS Method]()
-  * [Window Methode]()
-  * [Sliding Window Methode]()
+  * [Window Methods]()
 * [Data](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/CALIPER-Dataset)
-* [Versions]()
+* [Data from Generator]()
