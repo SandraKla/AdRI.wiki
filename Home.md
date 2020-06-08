@@ -5,6 +5,24 @@ library(shiny)
 runApp("app.R")
 ```
 
+## Packages 
+
+* boot: Version 1.3-24 | 1.3-25
+* dplyr: Version 0.8.3 | 1.0.0
+* DT: Version 0.11 | 0.13
+* gamlss: Version 5.1-6  
+* gamlss.add: Version 5.1-6 
+* gamlss.util: Version 5.1-6 
+* plotly: Version 4.9.1 | 4.9.2.1
+* rpart: Version 4.1-15 
+* rpart.plot: Version 3.0.8 
+* shiny: Version 1.4.0 | 1.4.0.2
+* zoo: 1.8-6 | 1.8-8
+
+## R-Version
+
+R version 3.6.1 (Action of the Toes)
+
 ## References
 
 Rigby R.A. and Stasinopoulos D.M. (2005). Generalized additive models for location, scale and shape,(with discussion),
