@@ -5,4 +5,4 @@
   * [GAMLSS Method]()
   * [Window Methods]()
 * [Data](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/CALIPER-Dataset)
-* [Data from Generator]()
+* [Data from Generator](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Data-from-Generator)
