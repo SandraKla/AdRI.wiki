@@ -16,3 +16,10 @@
 * Box-Cole Green Exp. Distrubtion - orginal (`BCPEo`) 
 * Box-Cole Green _t_-Distribution (`BCT`) 
 * Box-Cole Green _t_-Distribution - orginal (`BCTo`)
+
+## Comparison
+
+* Akaike Information Criterium (AIC)
+* Bayesian Information Criterium (BIC)/Schwatz Bayesian Criterion (SBC)
+* Generalized Infromation Criterium (GAIC)
+* Pseudo R-Squared (R^2)
