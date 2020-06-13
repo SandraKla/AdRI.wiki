@@ -4,17 +4,17 @@
 ***
 
 
-* _boot_: Version 1.3-24 | 1.3-25
-* _dplyr_: Version 0.8.3 | 1.0.0
-* _DT_: Version 0.11 | 0.13
-* _gamlss_: Version 5.1-6  
-* _gamlss.add_: Version 5.1-6 
-* _gamlss.util_: Version 5.1-6 
-* _plotly_: Version 4.9.1 | 4.9.2.1
-* _rpart_: Version 4.1-15 
-* _rpart.plot_: Version 3.0.8 
-* _shiny_: Version 1.4.0 | 1.4.0.2
-* _zoo_: 1.8-6 | 1.8-8
+* [_boot_](https://cran.r-project.org/web/packages/boot/index.html): Version 1.3-24 | 1.3-25
+* [_dplyr_](https://cran.r-project.org/web/packages/dplyr/index.html): Version 0.8.3 | 1.0.0
+* [_DT_](https://cran.r-project.org/web/packages/DT/index.html): Version 0.11 | 0.13
+* [_gamlss_](https://cran.r-project.org/web/packages/gamlss/index.html): Version 5.1-6  
+* [_gamlss.add_](https://cran.r-project.org/web/packages/gamlss.add/index.html): Version 5.1-6 
+* [_gamlss.util_](https://cran.r-project.org/web/packages/gamlss.util/index.html): Version 5.1-6 
+* [_plotly_](https://cran.r-project.org/web/packages/plotly/index.html): Version 4.9.1 | 4.9.2.1
+* [_rpart_](https://cran.r-project.org/web/packages/rpart/index.html): Version 4.1-15 
+* [_rpart.plot_](https://cran.r-project.org/web/packages/rpart.plot/index.html): Version 3.0.8 
+* [_shiny_](https://cran.r-project.org/web/packages/shiny/index.html): Version 1.4.0 | 1.4.0.2
+* [_zoo_](https://cran.r-project.org/web/packages/zoo/index.html): 1.8-6 | 1.8-8
 
 ## References
 
