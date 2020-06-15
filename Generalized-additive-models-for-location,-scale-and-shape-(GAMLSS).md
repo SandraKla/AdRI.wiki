@@ -8,8 +8,6 @@
 
 * Normal distribution (`NO`) 
 * Log-Normal distribution (`LOGNO`)
-* Gamma Distribution (`GA`)
-* _t_-Distribution (`TF`)
 * Box-Cole Green Distrubtion (`BCCG`)
 * Box-Cole Green Distrubtion - orginal (`BCCGo`)
 * Box-Cole Green Exp. Distrubtion (`BCPE`)
