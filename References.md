@@ -9,7 +9,6 @@
 * [_DT_](https://cran.r-project.org/web/packages/DT/index.html): Version 0.11 | 0.13
 * [_gamlss_](https://cran.r-project.org/web/packages/gamlss/index.html): Version 5.1-6  
 * [_gamlss.add_](https://cran.r-project.org/web/packages/gamlss.add/index.html): Version 5.1-6 
-* [_gamlss.util_](https://cran.r-project.org/web/packages/gamlss.util/index.html): Version 5.1-6 
 * [_plotly_](https://cran.r-project.org/web/packages/plotly/index.html): Version 4.9.1 | 4.9.2.1
 * [_rpart_](https://cran.r-project.org/web/packages/rpart/index.html): Version 4.1-15 
 * [_rpart.plot_](https://cran.r-project.org/web/packages/rpart.plot/index.html): Version 3.0.8 
