@@ -5,8 +5,7 @@ The biomarker data on the ARCHITECT c8000 from the [CALIPER study](https://calip
 * Bilirubin (total) in μmol/L
 * Calcium in mmol/L
 * Cholesterol in mmol/L
-* Creatinine (enzymatic) in μmol/L
-* Creatinine (Jaffee) in μmol/L
+* Creatinine in μmol/L
 * Lactate Dehydrogenase (LDH) in U/L
 * Total Protein in g/L
 * Triglyceride in mmol/L
