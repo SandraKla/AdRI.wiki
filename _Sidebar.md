@@ -1,4 +1,4 @@
-# Age-dependent-Reference-Intervals (AdRI)
+# Age-dependent-Reference-Intervals
 * [Home](https://github.com/SandraKla/Age-Dependent-Reference-Intervals/wiki)
 * [Preprocessing](https://github.com/SandraKla/Age-Dependent-Reference-Intervals/wiki/Preprocessing)
 * Methods
