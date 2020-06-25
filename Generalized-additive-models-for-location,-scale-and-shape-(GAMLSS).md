@@ -45,6 +45,9 @@ The package `gamlss` is used for the age-dependent reference intervals, where si
 ## Prediction (GAMLSS and LMS)
 The GAMLSS model can predict new reference values for LMS models and GAMLSS models, for this a Text-Output is aviable.
 
+##  Agegroups with the predicted models
+The predicted GAMLSS models can be used to make diskrete models, the deviation of the Reference Intervals is calculated and splitted with a given threshold. This agegroups are used to calculate the mean of the percentiles, to make it easy to save the reference intervals.
+
 ## Residuals 
 
 After fitted the GAMLSS models, the residuals to that model can be calculated and can be removed to delete possible outliers from the data (This must not be equal to the real outliers of the dataset!). With this cleaned data new models can be fitted. The residuals bigger than the given threshold or smaller than the negative threshold are deleted.
