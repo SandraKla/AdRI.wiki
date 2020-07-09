@@ -1,7 +1,4 @@
-The generated data from the [Generator](https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator) can be used in this Shiny App no matter if it generated with the help of the functions or given reference intervals. The generated data is treated as unique values and the stations name is "Generator".
-
-In the folder "data/Zierk_2015/" are six different dataset with generated data from Hemoglobin (gender seperated and with a simulation with one datapiont each day and 10), they can be modelled in the Shiny App. 
-
+The generated data from the [Generator](https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator) can be used in this Shiny App no matter if it generated with the help of the functions or given reference intervals. In the folder "data/PEDREF/" are six different dataset with generated data from Hemoglobin (Gender seperated and with a simulation with one datapoint each day and ten datapoints). The generated data is treated as unique values and the stations name is "Generator".
 
 ## References
 
