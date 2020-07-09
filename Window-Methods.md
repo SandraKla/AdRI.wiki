@@ -1,29 +1,42 @@
-### Method for the calculation of Reference Intervals
+# Method for the calculation of Reference Intervals
 
-* With no outlierdetection (this can be done at analysis with unique samples and tukey method with decision tree) 
-* With Tukey-Method
-
-* Nonparametric (Median, Quantile and Bootstrapping Confindence Intervals)
-* Parametric (Mean μ, Reference Intervals [μ +- 1.96 x σ], Confindence Intervals [RI +- 1.96 x σ/sqrt(n)])
-* QQ-Plot 
-
-This methods are avaiable for all three window-methods!
+* With **no Outlierdetection** (This can be done before at **Analysis** in the Shiny App with the selection of First unique samples and the Outlierdetection with the Tukey-method coupled to a Decision tree) 
+* With **Tukey**-Method
 ***
+* **Nonparametric** (Median, Quantile and Bootstrapping Confindence Intervals)
+* **Parametric** (Mean μ, Reference Intervals `μ +- 1.96 x σ`, Confindence Intervals `RI +- 1.96 x σ/sqrt(n)`)
+* **Hoffmann-Method** with QQ-Plots 
 
-## Regular Window-method
-The regular Window method seperated the data into regular age gropus given by the User in years or days. It is only recommended for small changes through the age, so for analytes with no strong age dependency. With this method you can get the reference interval for the whole data set, when the maximum age range is set.
+## Regular Window-Method
+The regular Window-Method seperated the data into regular age groups given by the user in years or days. It is only recommended for small changes through the age, so for analytes with no strong age dependency. With this method you can get the reference interval for the whole data set, when the maximum age range is set.
 
-## Window-method coupled Decision Tree
-Decision Trees are used for machine learning. They can be used for classification (_supervised learning_), but also for clustering (_unsupervised learning_). In the Shiny the Decision Tree is used as a tool to seperate into agegroups with similar values. The Decision Tree is builded with the package rpart: 
+## Window-Method coupled Decision Tree
+Decision Trees are used for machine learning. They can be used for classification (_supervised learning_), but also for clustering (_unsupervised learning_). In the Shiny the Decision Tree is used as a tool to seperate into age-groups with similar values. The Decision Tree is builded with the package [rpart](https://cran.r-project.org/web/packages/rpart/rpart.pdf) and visualize with [rpart.plot](https://cran.r-project.org/web/packages/rpart.plot/rpart.plot.pdf): 
 
 ```bash
-# minsplit_tree is default 120, but can be set higher or lower
-Decision_Tree <- rpart(value~age_days, method = "anova", control = rpart.control(minsplit = minsplit_tree))
+Decision_Tree <- rpart(value~age_days, method = "anova", control = rpart.control(minsplit = 360))
 ```
-And is visualized with rpart.plot: The plot from the Decision Tree give information about the predicted median (50% Percentil) of each group.
 
-After this the proposed age groups from the Decision Tree are used to calculate the reference intervals. 
+Then this proposed age groups from the Decision Tree are used to calculate the reference intervals. 
 
-## Sliding Window
+## Sliding Window-Method
 
-The Sliding window method goes through the data with a window with the help of the index (so the data must be roughly evenly distributed) and calulates the mean and percentiles and goes then with a window-steps further to the end.
+The Sliding window method goes through the data by a windowstep with a given window size with the help of the index (so the data must be roughly evenly distributed) and calulates the mean and percentiles.
+
+# Results
+
+The results can be downloaded as CSV and include:
+
+* Age-range in days
+* Median (nonparametric and Hoffmann-Method) and Mean (parametric)
+* 2.5% Reference Interval (+ 95% Confidence Interval)
+* 97.5% Reference Interval (+ 95% Confidence Interval)
+
+# Comparison
+
+The Regular Window-Method and Window-Method coupled Decision Tree can be compared with the metrics:
+
+* R-Squared (R<sup>2</sup>)
+* Mean Absolute Error (MAE)
+* Mean squared error (MSE)
+* Root mean squared error (RMSE)
