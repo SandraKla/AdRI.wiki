@@ -1,8 +1,11 @@
-Welcome to the Age-dependent-Reference-Intervals wiki!
+**Welcome to the Age-dependent-Reference-Intervals wiki!**
+<img src="https://github.com/SandraKla/Age-dependent-Reference-Intervals/blob/master/Logo.svg" width="225px" height="150px" align="right"/>
 
-This Shiny App was developed to create age-dependent reference intervals using different methods ([**LMS**](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/LMS), [**GAMLSS**](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Generalized-additive-models-for-location,-scale-and-shape-(GAMLSS)), [**Window-Methods**](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Window-Methods)). Reference Intervals are established using the central 95% range of measurements, defined by the 2.5<sup>th</sup> and 97.5<sup>th</sup> percentiles, using a minimum sample size of 120, as recommended by the CLSI guideline.
+This Shiny App was developed to create **A**ge-**d**ependent **R**eference **I**ntervals (**AdRI**) using different methods ([**LMS**](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/LMS), [**GAMLSS**](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Generalized-additive-models-for-location,-scale-and-shape-(GAMLSS)), [**Window-Methods**](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Window-Methods) and [**Regression**](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Regression)). By **LMS** the distribution of the data is selected from the Box-Cox Cole and Green Distribution (`BCCG`), Box-Cox Power Exponential Distribution (`BCPE`) or Box-Cox t Distribution (`BCT`) and by **GAMLSS** additionally the Normal-Distribution (`NO`) and Log-Normal-Distribution (`LOGNO`). The models are created with the package [gamlss](https://www.gamlss.com). The **GAMLSS** Models have different smooth additive terms (available P-Splines, Cubic Splines, Polynomials (Degree 3 and 4), Neural Networks and Decision Trees). Currently three **Window-Methods** are available regular windows, windows calculated to a Decision Tree and the sliding windows with different sizes and four types of **Regressions**.
 
-By **LMS** models the distribution of the data can be freely selected from: Box-Cox Cole and Green Distribution (BCCG), Box-Cox Power Exponential Distribution (`BCPE`) or Box-Cox t Distribution (`BCT`) and by **GAMLSS** models additionally the Normal-Distribution (`NO`), Log-Normal-Distribution (`LOGNO`), Gamma-Distribution (`GA`) or t-Distribution (`TF`). The models are created with the package [`gamlss`](https://www.gamlss.com). The **GAMLSS** models have different smooth additive terms (available P-Splines, Cubic Splines, Polynomials (Degree 3 and 4), Neural Networks and Decision Trees). Currently three Window-Methods are available regular windows, windows connected to a Decision Tree and the sliding windows.
+Reference Intervals are established using the central 95% range of measurements, defined by the 2.5<sup>th</sup> and 97.5<sup>th</sup> percentiles, using a minimum sample size of 120, as recommended by the CLSI guideline.
+
+
 
 ## Installation
 
@@ -18,9 +21,7 @@ Or without download:
 library(shiny)
 runGitHub("Age-dependent-Reference-Intervals","SandraKla")
 ```
-**Warning!** This Shiny application has not been enough validated! There is no warranty for the app and/or the reference intervals.
-
 
 ## Contact
 
-Please contact the developer under the Email-adress: _sandrakla97@web.de_, if you have any questions or problems.
+**Warning!** This Shiny application has not been enough validated! There is no warranty for the app and/or the reference intervals! Please contact the developer under the Email-adress: _sandrakla97@web.de_, if you have any questions or problems.
