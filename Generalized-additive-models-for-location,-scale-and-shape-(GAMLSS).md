@@ -38,9 +38,9 @@ For this the function `lms()` is used. The LMS will automatic find the best fit 
 
 * Visual evaluation
 * Statistic Plots: QQ-Plot, Wormplots and other plot for the analysis
-* Akaike Information Criterium (AIC)
-* Bayesian Information Criterium (BIC) / Schwatz Bayesian Criterion (SBC)
-* Generalized Infromation Criterium (GAIC)
+* Akaike Information Criterion (AIC)
+* Bayesian Information Criterion (BIC) / Schwatz Bayesian Criterion (SBC)
+* Generalized Infromation Criterion (GAIC)
 * Pseudo R-Squared (R<sup>2</sup>)
 
 # Prediction
