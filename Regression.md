@@ -9,8 +9,8 @@ For the laboratory information system it is difficult to save complex models lik
 
 ## Comparison
 
-* Akaike Information Criterium (AIC)
-* Bayesian Information Criterium (BIC)/Schwatz Bayesian Criterion (SBC)
+* Akaike Information Criterion (AIC)
+* Bayesian Information Criterion (BIC)/Schwatz Bayesian Criterion (SBC)
 * R-Squared (R<sup>2</sup>)
 * Mean Absolute Error (MAE)
 * Mean squared error (MSE)
