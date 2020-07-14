@@ -3,9 +3,14 @@
 
 This Shiny App was developed to create **A**ge-**d**ependent **R**eference **I**ntervals (**AdRI**) using different methods ([**LMS**](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/LMS), [**GAMLSS**](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Generalized-additive-models-for-location,-scale-and-shape-(GAMLSS)), [**Window-Methods**](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Window-Methods) and [**Regression**](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Regression)). By **LMS** the distribution of the data is selected from the Box-Cox Cole and Green Distribution (`BCCG`), Box-Cox Power Exponential Distribution (`BCPE`) or Box-Cox t Distribution (`BCT`) and by **GAMLSS** additionally the Normal-Distribution (`NO`) and Log-Normal-Distribution (`LOGNO`). The models are created with the package [gamlss](https://www.gamlss.com). The **GAMLSS** Models have different smooth additive terms (available P-Splines, Cubic Splines, Polynomials (Degree 3 and 4), Neural Networks and Decision Trees). Currently three **Window-Methods** are available regular windows, windows calculated to a Decision Tree and the sliding windows with different sizes and four types of **Regressions**.
 
-Reference Intervals are established using the central 95% range of measurements, defined by the 2.5<sup>th</sup> and 97.5<sup>th</sup> percentiles, using a minimum sample size of 120, as recommended by the CLSI guideline.
+Reference Intervals are established using the central 95% range of measurements, defined by the 2.5<sup>th</sup> and 97.5<sup>th</sup> percentiles, using a minimum sample size of 120, as recommended by the CLSI guideline. All results can be downloaded. To change the age in years in the results (e.g. 3.75) in Year/Months/Days (e.g. 3 Years 9 Months 0 Days) use in Excel:
 
-
+```bash
+# German Excel
+=GANZZAHL(A1) & " Years " & GANZZAHL((A1-GANZZAHL(A1))*12) & " Months " & RUNDEN((((A1-GANZZAHL(A1))*12)-GANZZAHL((A1-GANZZAHL(A1))*12))*30;0)& " Days"
+# Englisch Excel
+=INT(A1) & " Years " & INT((A1-GANZZAHL(A1))*12) & " Months " & ROUND((((A1-INT(A1))*12)-INT((A1-INT(A1))*12))*30;0)& " Days"
+```
 
 ## Installation
 
