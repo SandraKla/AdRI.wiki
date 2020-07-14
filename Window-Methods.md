@@ -23,6 +23,10 @@ Then this proposed age groups from the Decision Tree are used to calculate the r
 
 The Sliding window method goes through the data by a windowstep with a given window size with the help of the index (so the data must be roughly evenly distributed) and calulates the mean and percentiles.
 
+## LIS Window-Method
+
+To customize the Window Method for one analyte for your Laboratory information system (LIS) you can use, your own limits for the age ranges. For this change the row 12 in "app.R" to your age ranges saved in your LIS. Only available if you download the Shiny App from GitHub! With runGitHub() the complete range will be used for the calculation! 
+
 # Results
 
 The results can be downloaded as CSV and include:
