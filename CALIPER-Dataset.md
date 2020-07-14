@@ -3,7 +3,6 @@
 The biomarker data on the ARCHITECT c8000 from the [CALIPER study](https://caliper.research.sickkids.ca/#/) are available. For this purpose, the data was brought into the appropriate form for analysis in this Shiny App:
 
 * Calcium in mmol/L
-* Cholesterol in mmol/L
 * Creatinine in μmol/L
 * Iron in μmol/L
 * Lactate Dehydrogenase in U/L
