@@ -25,7 +25,7 @@ The Sliding window method goes through the data by a windowstep with a given win
 
 ## LIS Window-Method
 
-To customize the Window Method for one analyte for your Laboratory information system (LIS) you can use, your own limits for the age ranges. For this change the row 12 in "app.R" to your age ranges saved in your LIS. Only available if you download the Shiny App from GitHub! With runGitHub() the complete range will be used for the calculation! 
+To customize the Window Method for one analyte for your Laboratory information system (LIS) you can use, your own limits for the age ranges (Use the Template LIS_Table_Template_lis.csv! Data must end with lis.csv).
 
 # Results
 
