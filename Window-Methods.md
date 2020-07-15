@@ -25,7 +25,7 @@ The Sliding window method goes through the data by a windowstep with a given win
 
 ## LIS Window-Method
 
-To customize the Window Method for one analyte for your Laboratory information system (LIS) you can use, your own limits for the age ranges (Use the Template LIS_Table_Template_lis.csv! Data must end with lis.csv).
+To customize the Window Method for one analyte for your Laboratory information system (LIS) you can use, your own limits for the age ranges (Use the Template LIS_Table_Template_lis.txt! Data must end with lis.txt).
 
 # Results
 
