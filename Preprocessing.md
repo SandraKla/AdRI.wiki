@@ -1,7 +1,7 @@
 ## Preprocessing
 
 The data must be saved as CSV-format, an example dataset "Data_Table_Template" is in the folder "data".
-The data is readed with read.csv2() and the tables are writen with write.csv2() for the European style CSV, with commas as decimal point characters and the semi-colon as the separator!
+The data is readed with `read.csv2()` and the tables are writen with `write.csv2()` for the European style CSV, with commas as decimal point characters and the semi-colon as the separator!
 
 The data must contain the following information: `SEX`, `ALTER` (age in years), `ALTERTAG` (age in days), `ERGEBNIST1` (value of the analyte) and `CODE1` (name of the analyte):
 
