@@ -1,6 +1,6 @@
 # Data from the CALIPER Study
 
-The biomarker data on the ARCHITECT c8000 from the [CALIPER study](https://caliper.research.sickkids.ca/#/) are available. For this purpose, the data was brought into the appropriate form for analysis in this Shiny App:
+The biomarker data on the ARCHITECT c8000 from the [CALIPER study](https://caliper.research.sickkids.ca/#/) are available. For this purpose, the data was brought into the appropriate form for analysis in this Shiny App. In addition, there are suitable fixed age groups from the [CALIPER database](https://caliper.research.sickkids.ca/#/) for the LIS Window method (Ending of the data with lis.csv):
 
 * Calcium in mmol/L
 * Creatinine in μmol/L
