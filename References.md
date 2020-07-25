@@ -6,7 +6,7 @@
 * [DT](https://cran.r-project.org/web/packages/DT/index.html): Version 0.11 | 0.13
 * [gamlss](https://cran.r-project.org/web/packages/gamlss/index.html): Version 5.1-6  
 * [gamlss.add](https://cran.r-project.org/web/packages/gamlss.add/index.html): Version 5.1-6 
-* [hexbin](https://cran.r-project.org/web/packages/hexbin/index.html): 1.28.0
+* ([hexbin](https://cran.r-project.org/web/packages/hexbin/index.html): 1.28.0)
 * ([MASS](https://cran.r-project.org/web/packages/MASS/index.html): 7.3-51.5)
 * [plotly](https://cran.r-project.org/web/packages/plotly/index.html): Version 4.9.1 | 4.9.2.1
 * [rpart](https://cran.r-project.org/web/packages/rpart/index.html): Version 4.1-15 
