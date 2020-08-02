@@ -1,8 +1,8 @@
 ## Regression
 
-For the laboratory information system it is difficult to save complex models like the GAMLSS or LMS-Models. It is easier to save functions with can model the age-dependent reference intervals. For this four regression are avaible:
+For the Laboratory Information System (LIS) it is difficult to save complex models like the age-dependent GAMLSS models. Small functions can be saved easier and for this purpose four regression are available in this Shiny App:
 
-* Linear Regression (suitable for small age steps)
+* Linear Regression
 * Polynomial Regression (Degree 3)
 * Polynomial Regression (Degree 4)
 * Polynomial Regression (Degree 10)
@@ -10,7 +10,7 @@ For the laboratory information system it is difficult to save complex models lik
 ## Comparison
 
 * Akaike Information Criterion (AIC)
-* Bayesian Information Criterion (BIC)/Schwatz Bayesian Criterion (SBC)
+* Bayesian Information Criterion (BIC) / Schwatz Bayesian Criterion (SBC)
 * R-Squared (R<sup>2</sup>)
 * Mean Absolute Error (MAE)
 * Mean squared error (MSE)
