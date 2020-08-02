@@ -24,4 +24,6 @@ Rigby, Robert & Stasinopoulos, Dm & Heller, Gillian & De Bastiani, Fernanda. (20
 
 Stasinopoulos, Dm & Rigby, Robert & Heller, Gillian & Voudouris, Vlasios & De Bastiani, Fernanda. (2017). Flexible regression and smoothing: Using GAMLSS in R. [10.1201/b21973](https://doi.org/10.1201/b21973). 
 
+Stasinopoulos, Dm & Rigby, Robert. (2007). Generalized additive models for Location Scale and Shape (GAMLSS) in R. Journal of Statistical Software. 23. [10.18637/jss.v023.i07](https://doi.org/10.18637/jss.v023.i07). 
+
 Klawonn, F., Hoffmann, G., & Orth, M. (2020). Quantitative laboratory results: normal or lognormal distribution?, Journal of Laboratory Medicine, 44(3), 143-150. [10.1515/labmed-2020-0005](https://doi.org/10.1515/labmed-2020-0005).
