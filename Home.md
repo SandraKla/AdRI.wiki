@@ -9,9 +9,8 @@ This Shiny App was developed to create **A**ge-**d**ependent **R**eference **I**
 When the Shiny App is opened in a browser, **all data can be downloaded**. All tables can be saved as CSV and figures as PNG and some as EPS & JPEG (for Plotly figures use the menu in the right corner). The full page can be downloaded as PDF with a right click. To change the age in the tables  (e.g. 3.75 years) to Year/Months/Days (e.g. 3 Years 9 Months 0 Days) use the following functions in Excel:
 
 ```bash
-# For Germany:
 =INT(A1) & " Years " & INT((A1-INT(A1))*12) & " Months " & ROUND((((A1-INT(A1))*12)-INT((A1-INT(A1))*12))*30;0)& " Days"
-=GANZZAHL(A1) & " Years " & GANZZAHL((A1-GANZZAHL(A1))*12) & " Months " & RUNDEN((((A1-GANZZAHL(A1))*12)-GANZZAHL((A1-GANZZAHL(A1))*12))*30;0)& " Days"
+=GANZZAHL(A1) & " Years " & GANZZAHL((A1-GANZZAHL(A1))*12) & " Months " & RUNDEN((((A1-GANZZAHL(A1))*12)-GANZZAHL((A1-GANZZAHL(A1))*12))*30;0)& " Days" (GERMANY)
 ```
 ## Installation
 
