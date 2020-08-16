@@ -12,7 +12,7 @@ The biomarker data from the [CALIPER study](https://doi.org/10.1373/clinchem.201
 
 # AdRI-Generator
 
-The generated data from the Shiny App [AdRI-Generator](https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator) can be used in this Shiny App no matter if it is generated with the help of the functions or for given reference intervals. In the [PEDREF folder](https://github.com/SandraKla/Age-dependent-Reference-Intervals/tree/master/data/PEDREF) are six different generated datasets from the PEDREF study for Hemoglobin (gender seperated and with a simulation with one datapoint and ten datapoints each day). In the [Generator folder](https://github.com/SandraKla/Age-dependent-Reference-Intervals/tree/master/data/Generator) are three datasets from the [AdRI-Generator](https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator).
+The generated data from the Shiny App [AdRI-Generator](https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator) can be used in this Shiny App no matter if it is generated with the help of the functions or for given reference intervals. In the [PEDREF folder](https://github.com/SandraKla/Age-dependent-Reference-Intervals/tree/master/data/PEDREF) are six different generated datasets from the PEDREF study for Hemoglobin (gender seperated and with a simulation with one datapoint and ten datapoints each day). In the [Generator folder](https://github.com/SandraKla/Age-dependent-Reference-Intervals/tree/master/data/Generator) are three datasets from the [AdRI-Generator](https://github.com/SandraKla/Age-dependent-Reference-Intervals/tree/master/data/Generator_AdRI).
 
 ## References
 
