@@ -6,4 +6,5 @@
   * [Window-Methods](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Window-Methods)
   * [Regression](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Regression)
 * [Data](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Dataset)
-* [References](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/References)
+* [Versions](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Versions)
+* [References](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Reference)
