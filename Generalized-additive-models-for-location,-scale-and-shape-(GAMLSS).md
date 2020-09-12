@@ -6,12 +6,9 @@ Two algortithms can be used: The Rigby & Stasinopoulos algorithm (`RS`) and the 
 
 * Normal distribution (`NO`) 
 * Log-Normal distribution (`LOGNO`)
-* Box-Cole Green Distrubtion (`BCCG`)
-* Box-Cole Green Exp. Distrubtion (`BCPE`)
-* Box-Cole Green _t_-Distribution (`BCT`)
-* Box-Cole Green Distrubtion - orginal (`BCCGo`)
-* Box-Cole Green Exp. Distrubtion - orginal (`BCPEo`)
-* Box-Cole Green _t_-Distribution - orginal (`BCTo`)
+* Box-Cole Green Distrubtion (`BCCG`) | Box-Cole Green Distrubtion - original (`BCCGo`)
+* Box-Cole Green Exp. Distrubtion (`BCPE`) | Box-Cole Green Exp. Distrubtion - original (`BCPEo`)
+* Box-Cole Green _t_-Distribution (`BCT`) | Box-Cole Green _t_-Distribution - original (`BCTo`)
 
 The package [_gamlss_](https://www.gamlss.com) is used for the Age-dependent Reference Intervals, where six different additive terms are used:
 
@@ -30,9 +27,9 @@ The semi-parametric LMS-Method was developed by Cole and Green in 1992 for fitti
 
 For this the function `lms()` in the package [_gamlss_](https://www.gamlss.com) is used. The LMS will automaticly find the best fit for this three distributions and is smoothed with the help of P-Splines: 
 
-* Box-Cole Green Distrubtion - orginal (`BCCGo`) -> **LMS**
-* Box-Cole Green Exp. Distrubtion - orginal (`BCPEo`) -> LMS**P**
-* Box-Cole Green _t_-Distribution - orginal (`BCTo`) -> LMS**T**
+* Box-Cole Green Distrubtion - original (`BCCGo`) -> **LMS**
+* Box-Cole Green Exp. Distrubtion - original (`BCPEo`) -> LMS**P**
+* Box-Cole Green _t_-Distribution - original (`BCTo`) -> LMS**T**
 
 # Comparison
 
@@ -44,4 +41,4 @@ For this the function `lms()` in the package [_gamlss_](https://www.gamlss.com) 
 * Pseudo R-Squared (R<sup>2</sup>)
 
 # Prediction
-The GAMLSS and LMS model can be used to predict new reference values. The predicted percentiles can be used to make descrete models, the deviation of the upper/lower Reference Intervals is calculated and divides the ages with a given threshold. These age groups are used to calculate the means of the percentiles to make it easy to save the reference intervals in the Laboratory Informations Systems (LIS).
+The GAMLSS and LMS model can be used to predict new reference values. The predicted percentiles can be used to make discrete models, the deviation of the upper/lower Reference Intervals is calculated and divides the ages when the threshold is reached. These age groups are used to calculate the mean of the percentiles to make it easy to save the reference intervals in the Laboratory Information Systems (LIS).
