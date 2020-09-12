@@ -1,5 +1,3 @@
-## Versions
-
 * [R](https://www.r-project.org): Version 3.6.1 (_Action of the Toes_)
 * [boot](https://cran.r-project.org/web/packages/boot/index.html): Version 1.3-24 | 1.3-25
 * [dplyr](https://cran.r-project.org/web/packages/dplyr/index.html): Version 0.8.3 | 1.0.0
