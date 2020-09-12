@@ -1,15 +1,15 @@
 # Calculation of Reference Intervals
 
-* With **no Outlierdetection** (This can be done under the Tab **Analysis** in the Shiny App with the selection of the first unique value and the Outlierdetection with the Tukey-method coupled to a Decision tree) 
-* With **Tukey**-Method (All Tukey-Method differentiate between Normal- and Lognormal Distribution)
-* **Nonparametric** (Median, Quantiles and 95% Bootstrapping Confindence Intervals)
-* **Parametric** (Mean μ, Reference Intervals `μ ± 1.96 * σ`, Confindence Intervals `RI ± 1.96 * σ/sqrt(n)`)
-* **Hoffmann-Method** with QQ-Plots and Linear Regression 
+* With **no Outlierdetection**: This can be done under the Tab **Analysis** in the Shiny App with the selection of the first unique value and the Outlierdetection with the Tukey-method coupled to a Decision Tree. 
+* With **Tukey**-Method: All Tukey-Method differentiate between Normal- and Lognormal-Distribution.
+* **Nonparametric**: Median, Quantiles and 95% Bootstrapping Confindence Intervals
+* **Parametric**: Mean μ, Reference Intervals `μ ± 1.96 * σ`, Confindence Intervals `RI ± 1.96 * σ/sqrt(n)`
+* **Hoffmann-Method**: QQ-Plots
 
-The results can be downloaded as CSV and include:
+The results can be downloaded as CSV and include...
 
 * Age-range in days and years
-* Median (Nonparametric and Hoffmann-Method) and Mean (Parametric)
+* Median (Nonparametric and Hoffmann-Method) or Mean (Parametric)
 * 2.5% Reference Interval (+ 95% Confidence Interval)
 * 97.5% Reference Interval (+ 95% Confidence Interval)
 
@@ -25,7 +25,7 @@ The Sliding window method goes through the data by a windowstep with a given win
 
 ## LIS Window-Method
 
-Choosen age limits from the Laboratory Information System (LIS) can be used at this Window-method for the age ranges. Use as Template the TXT file [LIS_Table_template_lis.txt](https://github.com/SandraKla/Age-dependent-Reference-Intervals/blob/master/data/LIS_Table_Template_lis.txt).
+Choosen age limits from the Laboratory Information System (LIS) can be used at this Window-method for the age ranges. Use as Template the TXT file [LIS_Table_template.txt](https://github.com/SandraKla/Age-dependent-Reference-Intervals/blob/master/data/LIS_Table_Template.txt).
 
 # Comparison
 
