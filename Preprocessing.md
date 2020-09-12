@@ -1,6 +1,6 @@
 ## Preprocessing
 
-The data must be saved in the CSV format in the folder with the Shiny App. The data is loaded with `read.csv2()` and the tables are written with `write.csv2()` in the CSV File (in the European formate), with commas as decimal point characters and the semicolon as the separator! The data must contain the following information: **SEX**, **ALTER** (age in years), **ALTERTAG** (age in days), **ERGEBNIST1** (value of the analyte) and **CODE1** (name of the analyte):
+The data must be saved in the CSV format in the folder with the Shiny App. The data is loaded with `read.csv2()` and the tables are written with `write.csv2()` in the CSV file (in the European formate), with commas as decimal point characters and the semicolon as the separator! The data must contain the following information: **SEX**, **ALTER** (age in years), **ALTERTAG** (age in days), **ERGEBNIST1** (value of the analyte) and **CODE1** (name of the analyte):
 
 ### Manually:
 * **Select the dataset**
