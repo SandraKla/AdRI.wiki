@@ -3,7 +3,7 @@
 * [R](https://www.r-project.org): Version 3.6.1 (_Action of the Toes_)
 * [boot](https://cran.r-project.org/web/packages/boot/index.html): Version 1.3-24 | 1.3-25
 * [dplyr](https://cran.r-project.org/web/packages/dplyr/index.html): Version 0.8.3 | 1.0.0
-* [DT](https://cran.r-project.org/web/packages/DT/index.html): Version 0.11 | 0.13
+* [DT](https://cran.r-project.org/web/packages/DT/index.html): Version 0.11 | 0.13 | 0.15
 * [gamlss](https://cran.r-project.org/web/packages/gamlss/index.html): Version 5.1-6  
 * [gamlss.add](https://cran.r-project.org/web/packages/gamlss.add/index.html): Version 5.1-6 
 * ([hexbin](https://cran.r-project.org/web/packages/hexbin/index.html): 1.28.0)
