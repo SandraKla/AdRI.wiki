@@ -7,5 +7,5 @@
   * [Regression](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Regression)
 * [Data](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Dataset)
 * [Example](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Example)
-* [Versions](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Versions)
+* [Software](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Software)
 * [References](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Reference)
