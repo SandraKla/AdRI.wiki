@@ -19,6 +19,10 @@ Stasinopoulos, Dm & Rigby, Robert. (2007). Generalized additive models for Locat
 
 ## zlog
 
+Hoffmann, G., Klawonn, F., Lichtinghagen, R. & Orth, M. (2017). The zlog value as a basis for the standardization of laboratory results. LaboratoriumsMedizin, 41(s1), 20170135. [10.1515/labmed-2017-0135](https://doi.org/10.1515/labmed-2017-0135)
+
+## Bowley Skewness
+
 Klawonn, F., Hoffmann, G., & Orth, M. (2020). Quantitative laboratory results: normal or lognormal distribution?, Journal of Laboratory Medicine, 44(3), 143-150. [10.1515/labmed-2020-0005](https://doi.org/10.1515/labmed-2020-0005).
 
 ## Age partitioning
