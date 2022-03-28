@@ -1,3 +1,13 @@
+## Data
+
+Zierk J, Hirschmann J, Toddenroth D, et al. Next-generation reference intervals for pediatric hematology. Clin Chem Lab Med. 2019;57(10):1595‐1607. [10.1515/cclm-2018-1236](https://doi.org/10.1515/cclm-2018-1236)
+
+Zierk J, Arzideh F, Rechenauer T, et al. Age- and sex-specific dynamics in 22 hematologic and biochemical analytes from birth to adolescence. Clin Chem. 2015;61(7):964‐973. [10.1373/clinchem.2015.239731](https://doi.org/10.1373/clinchem.2015.239731)
+
+David A Colantonio, Lianna Kyriakopoulou, Man Khun Chan, Caitlin H Daly, Davor Brinc, Allison A Venner, Maria D Pasic, David Armbruster, Khosrow Adeli, Closing the Gaps in Pediatric Laboratory Reference Intervals: A CALIPER Database of 40 Biochemical Markers in a Healthy and Multiethnic Population of Children, Clinical Chemistry, Volume 58, Issue 5, 1 May 2012, Pages 854–868, [https://doi.org/10.1373/clinchem.2011.177741](https://doi.org/10.1373/clinchem.2011.177741)
+
+## GAMLSS
+
 Rigby R.A. and Stasinopoulos D.M. (2005). Generalized additive models for location, scale and shape,(with discussion),
   Appl. Statist., 54, part 3, pp 507-554, [10.1111/j.1467-9876.2005.00510.x](https://doi.org/10.1111/j.1467-9876.2005.00510.x).
 
@@ -7,7 +17,11 @@ Stasinopoulos, Dm & Rigby, Robert & Heller, Gillian & Voudouris, Vlasios & De Ba
 
 Stasinopoulos, Dm & Rigby, Robert. (2007). Generalized additive models for Location Scale and Shape (GAMLSS) in R. Journal of Statistical Software. 23. [10.18637/jss.v023.i07](https://doi.org/10.18637/jss.v023.i07). 
 
+## zlog
+
 Klawonn, F., Hoffmann, G., & Orth, M. (2020). Quantitative laboratory results: normal or lognormal distribution?, Journal of Laboratory Medicine, 44(3), 143-150. [10.1515/labmed-2020-0005](https://doi.org/10.1515/labmed-2020-0005).
+
+## Age partitioning
 
 Yang Q, Lew HY, Peh RH, Metz MP, Loh TP. An automated and objective method for age partitioning of reference intervals based on continuous centile curves. Pathology. 2016;48(6):581-585. [10.1016/j.pathol.2016.07.002](https://doi.org/10.1016/j.pathol.2016.07.002).
 
