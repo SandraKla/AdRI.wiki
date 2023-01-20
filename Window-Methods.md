@@ -25,7 +25,7 @@ The Sliding window method goes through the data by a windowstep with a given win
 
 ## LIS Window-Method
 
-Choosen age limits from the Laboratory Information System (LIS) can be used at this Window-method for the age ranges. Use as Template the TXT file [LIS_Table_template.txt](https://github.com/SandraKla/Age-dependent-Reference-Intervals/blob/master/data/LIS_Table_Template.txt).
+Choosen age limits from the Laboratory Information System (LIS) can be used at this Window-method for the age ranges. Use as Template the CSV files in the CALIPER_LIS folder. Please append to the filename the extension __lis_!
 
 # Comparison
 
