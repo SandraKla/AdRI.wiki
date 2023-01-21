@@ -4,6 +4,7 @@ The biomarker data from the [CALIPER study](https://doi.org/10.1373/clinchem.201
 
 * Albumin G (g/L)
 * Albumin P (g/L)
+* Alkaline Phosphatase (U/L)
 * ALT (ACT) (U/L)
 * ALT (U/L)
 * Amylase (U/L)
