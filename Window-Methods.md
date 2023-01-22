@@ -1,7 +1,8 @@
 # Calculation of Reference Intervals
 
 * With **no Outlierdetection**: This can be done under the Tab **Analysis** in the Shiny App with the selection of the first unique value and the Outlierdetection with the Tukey-method coupled to a Decision Tree. 
-* With **Tukey**-Method: All Tukey-Method differentiate between Normal- and Lognormal-Distribution.
+* With **RefLim**
+
 * **Nonparametric**: Median, Quantiles and 95% Bootstrapping Confindence Intervals
 * **Parametric**: Mean μ, Reference Intervals `μ ± 1.96 * σ`, Confindence Intervals `RI ± 1.96 * σ/sqrt(n)`
 * **Hoffmann-Method**: QQ-Plots
