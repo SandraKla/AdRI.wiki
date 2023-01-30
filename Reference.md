@@ -25,6 +25,8 @@ Klawonn, F., Hoffmann, G., & Orth, M. (2020). Quantitative laboratory results: n
 
 Georg Hoffmann & Frank Klawonn (2022). RefLim: Quick & Easy Verification of Reference Limits in Laboratory Medicine. https://reflim.github.io/Epub/
 
+Georg Hoffmann & Frank Klawonn (2022).Überprüfung von Referenzintervallen: Schnelle Orientierung. https://www.trillium.de/zeitschriften/trillium-diagnostik/ausgaben-2022/td-heft-2/2022-immunologie/default-167018def5/ueberpruefung-von-referenzintervallen-schnelle-orientierung.html
+
 ## Age partitioning
 
 Yang Q, Lew HY, Peh RH, Metz MP, Loh TP. An automated and objective method for age partitioning of reference intervals based on continuous centile curves. Pathology. 2016;48(6):581-585. [10.1016/j.pathol.2016.07.002](https://doi.org/10.1016/j.pathol.2016.07.002).
