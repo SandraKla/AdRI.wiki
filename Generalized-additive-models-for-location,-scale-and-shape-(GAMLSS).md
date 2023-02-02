@@ -21,6 +21,12 @@ The package [_gamlss_](https://www.gamlss.com) is used for the Age-dependent Ref
 
 After fitting the GAMLSS models, the residuals can be calculated. For detecting possible outliers the residuals bigger than the given threshold or smaller than the negative threshold are deleted (**WARNING!** This must not be equal to the real outliers of the dataset!). With this data the models are refitted and the data can be downloaded as CSV. 
 
+# Hyperparameter
+
+* Epochs: 50
+* Algorithm of Rigby & Stasinopoulos (RS)
+* Rest: Default
+
 # LMS
 
 The semi-parametric LMS-Method was developed by Cole and Green in 1992 for fitting the age to a response variable in order to create centile curves. These are commonly used to calculate percentile curves for various growth parameters in children such as by World Health Organization (WHO) Multicentre Growth Reference Study (MGRS) Group and growth reference curves for children and adolescents. The form of the LMS method is `Y ∼ D(µ, σ, ν, τ) ` with the distribution parameters µ = mean (**M**), σ = standard deviation (**S**), ν = skewnes (**L**), τ = kurtosis (**P** or **T**). 
