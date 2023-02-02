@@ -1,6 +1,11 @@
 # GAMLSS
 
-Generalized additive models for location, scale and shape (GAMLSS) are distributional regression models, where all the parameters of the assumed distribution for the response can be modeled as additive functions of the explanatory variables. The GAMLSS models can be created with various distributions and different additive terms for smoothing. They are parametric, in that they require a parametric distribution assumption for the response variable, and semiparametric in the sense that the modelling of the parameters involve non-parametric smoothing functions. (Stasinopoulos, Dm & Rigby, Robert. (2007). Generalized additive models for Location Scale and Shape (GAMLSS) in R. Journal of Statistical Software. 23. 10.18637/jss.v023.i07.)
+Generalized additive models for location, scale and shape (GAMLSS) are distributional regression models, where all the parameters of the assumed distribution for the response can be modeled as additive functions of the explanatory variables. The GAMLSS models can be created with various distributions and different additive terms for smoothing. They are parametric, in that they require a parametric distribution assumption for the response variable, and semiparametric in the sense that the modelling of the parameters involve non-parametric smoothing functions. (_Stasinopoulos, Dm & Rigby, Robert. (2007). Generalized additive models for Location Scale and Shape (GAMLSS) in R. Journal of Statistical Software. 23. 10.18637/jss.v023.i07._) The models create different functions, g stands for link-functions and h for the smooth methods for each parameter (µ = mean, σ = standard deviation, ν = skewness, τ = kurtosis): <br/><br/>
+
+`g1(µ) = h1(µ)`
+`g2(σ) = h2(σ)`
+`g3(ν) = h3(ν)`
+`g4(τ) = h4(τ)`
 
 Two algortithms can be used: The Rigby & Stasinopoulos algorithm (`RS`) and the Cole & Green algorithm (`CG`). The following distributions can be used for the GAMLSS models:
 
@@ -19,7 +24,7 @@ The package [_gamlss_](https://www.gamlss.com) is used for the Age-dependent Ref
 * Neural Network
 * Decision Tree
 
-After fitting the GAMLSS models, the residuals can be calculated. For detecting possible outliers the residuals bigger than the given threshold or smaller than the negative threshold are deleted (**WARNING!** This must not be equal to the real outliers of the dataset!). With this data the models are refitted and the data can be downloaded as CSV. 
+After fitting the GAMLSS models, the residuals can be calculated. For detecting possible outliers the residuals bigger than the given threshold or smaller than the negative threshold are deleted (**WARNING!** This must not be equal to the real outliers of the dataset!). With this data the models are refitted and the data can be downloaded as CSV. The predicted GAMLSS models can be used to make discrete models, the deviation of the upper/lower Reference Intervals is calculated and split with a given threshold. This age-groups are used to calculate the percentiles, to make it easy to save the reference intervals in the laboratory systems. (_Stasinopoulos, Dm & Rigby, Robert. (2007). Generalized additive models for Location Scale and Shape (GAMLSS) in R. Journal of Statistical Software. 23. 10.18637/jss.v023.i07._)
 
 # Hyperparameter
 
