@@ -2,7 +2,8 @@
 * [Home](https://github.com/SandraKla/Age-Dependent-Reference-Intervals/wiki)
 * [Preprocessing](https://github.com/SandraKla/Age-Dependent-Reference-Intervals/wiki/Preprocessing)
 * Methods
-  * [GAMLSS and LMS](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Generalized-additive-models-for-location,-scale-and-shape-(GAMLSS))
+  * [GAMLSS](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Generalized-additive-models-for-location,-scale-and-shape-(GAMLSS))
+  * [LMS](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/LMS)
   * [Window-Methods](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Window-Methods)
     * [RefLim](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/RefLim)
   * [Regression](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Regression)
