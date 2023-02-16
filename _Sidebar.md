@@ -8,6 +8,6 @@
   * [Regression](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Regression)
 * Dataset
   * [CALIPER](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Caliper-Dataset)
-  * [Generator](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Generator-Dataset)
+  * [AdRI-Generator](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Dataset-from-AdRI-Generator)
 * [Versions](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Versions)
 * [Reference](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Reference)
