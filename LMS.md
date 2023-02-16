@@ -7,3 +7,7 @@ For this the function `lms()` in the package [gamlss](https://www.gamlss.com) is
 * Box-Cole Green Distribution (`BCCGo`) -> **LMS**
 * Box-Cole Green Exp. Distribution (`BCPEo`) -> LMS**P**
 * Box-Cole Green _t_-Distribution -(`BCTo`) -> LMS**T**
+
+Hyperparameter:
+- k = 2: Penalty to be used in the GAIC
+- trans.x = TRUE: Whether to check for transformation in x
