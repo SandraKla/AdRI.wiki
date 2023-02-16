@@ -9,6 +9,5 @@
 * Dataset
   * [CALIPER](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Caliper-Dataset)
   * [Generator](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Generator-Dataset)
-* [Example](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Example)
 * [Versions](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Versions)
 * [Reference](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Reference)
