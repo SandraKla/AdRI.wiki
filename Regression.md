@@ -1,5 +1,3 @@
-## Regression
-
 For the Laboratory Information System (LIS) it is difficult to save complex models like the age-dependent GAMLSS models. Small functions can be saved easier and for this purpose four regression are available in this Shiny App:
 
 * Linear Regression
