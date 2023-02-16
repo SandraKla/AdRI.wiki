@@ -1,5 +1,3 @@
-## CALIPER Dataset
-
 The biomarker data from the [CALIPER study](https://doi.org/10.1373/clinchem.2011.177741) is available in this Shiny App in the [CALIPER folder](https://github.com/SandraKla/Age-dependent-Reference-Intervals/tree/master/data) with the corresponding reference intervals. The data was brought into the appropriate format for the analysis.
 
 * Albumin G (g/L)
@@ -42,4 +40,3 @@ The biomarker data from the [CALIPER study](https://doi.org/10.1373/clinchem.201
 * UHDL (Ultra HDL) (mmol/L)
 * Urea (mmol/L)
 * Uric Acid (µmol/L)
-
