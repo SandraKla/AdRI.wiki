@@ -5,7 +5,7 @@ For the Laboratory Information System (LIS) it is difficult to save complex mode
 * Polynomial Regression (Degree 4)
 * Polynomial Regression (Degree 10)
 
-<img src="https://github.com/SandraKla/Age-dependent-Reference-Intervals/blob/master/www/shiny_regression.png" align="center"/>
+<img src="https://github.com/SandraKla/AdRI/blob/master/www/shiny_regression.png" align="center"/>
 
 ## Comparison
 
