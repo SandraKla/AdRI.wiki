@@ -9,19 +9,19 @@ F;3;0;1;EXAMPLE
 M;3;0;2;EXAMPLE
 ```
 
-<img src="https://github.com/SandraKla/Age-dependent-Reference-Intervals/blob/master/www/shiny_overview.png" align="center"/>
+<img src="https://github.com/SandraKla/AdRI/blob/master/www/shiny_overview.png" align="center"/>
 
 The data set can be presorted:
 
 * with the **Age Range** in years or in days
 * with the **Sex**
 
-<img src="https://github.com/SandraKla/Age-dependent-Reference-Intervals/blob/master/www/shiny_barplot.png" align="center"/>
+<img src="https://github.com/SandraKla/AdRI/blob/master/www/shiny_barplot.png" align="center"/>
 
 * with the use of the **First unique value**. The default is TRUE (double or multiple values of the same patient will not be considered)
 * with the **Outlierdetection** with the iBoxplot95 coupled to a Decision Tree
 
-<img src="https://github.com/SandraKla/Age-dependent-Reference-Intervals/blob/master/www/shiny_tukey.png" align="center"/>
+<img src="https://github.com/SandraKla/AdRI/blob/master/www/shiny_tukey.png" align="center"/>
 
 ### Automatically:
 * **ID** (patient number) is automatic filled with unique numbers (if not specified)  
