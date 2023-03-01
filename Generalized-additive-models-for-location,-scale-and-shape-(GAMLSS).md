@@ -28,7 +28,7 @@ Hyperparameter:
 
 * Epochs: 50
 * Algorithm of Rigby & Stasinopoulos (RS)
-* Neural Network: size=3, decay=0.1
+* Neural Network: µ = 4 Hidden Layers, σ = 3 Hidden Layers, ν = 1 Hidden Layer, τ = 1 Hidden Layer, all decay=0.1
 
 After fitting the GAMLSS models, the residuals can be calculated. For detecting possible outliers the residuals bigger than the given threshold or smaller than the negative threshold are deleted (**WARNING!** This must not be equal to the real outliers of the dataset!). With this data the models are refitted and the data can be downloaded as CSV. 
 
