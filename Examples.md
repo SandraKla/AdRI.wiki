@@ -6,7 +6,7 @@ After running through the Shiny app, the discrete GAMLSS and LMS can be compared
 
 plot(value~age_days, data=data_analyte, pch = 20, cex = 1, col = "grey", xlab = "Age [Days]",
      ylab = ylab_, cex.lab = 1.25, cex.axis = 1.25, xaxs = "i",  
-     ylim = c(min(deviation_gamlss$`2.5% Percentil`, na.rm = TRUE), max(deviation_gamlss$`97.5% Percentil`, na.rm = TRUE) + 20))
+     ylim = c(min(deviation_gamlss$`2.5% Percentil`, na.rm = TRUE), max(deviation_gamlss$`97.5% Percentil`, na.rm = TRUE)))
 
 x_lower <- c(deviation_gamlss$`Age-range from`, tail(deviation_gamlss$`to [Days]`, 1))
 y_lower <- c(deviation_gamlss$`2.5% Percentil`, tail(deviation_gamlss$`2.5% Percentil`, 1))
@@ -65,7 +65,7 @@ for (i in 1: (nrow(lowerlimit)-1)){
   }
 }
 
-lis_m <- data.frame("Age-range from" = c(0, 15, 365, 10*365, 13*365, 15*365, 17*365), 
+lis_f <- data.frame("Age-range from" = c(0, 15, 365, 10*365, 13*365, 15*365, 17*365), 
                     "to [Days]" = c(14, 365, 10*365, 13*365, 15*365, 17*365, 19*365), 
                     "Age from" = c(0, 15/365, 1, 10, 13, 15, 17), 
                     "to [Years]" = c(14/365, 1, 10, 13, 15, 17, 19),
@@ -73,14 +73,14 @@ lis_m <- data.frame("Age-range from" = c(0, 15, 365, 10*365, 13*365, 15*365, 17*
                     "97.5% Percentil" = c(273, 518, 369, 460, 280, 128, 95), check.names = FALSE)
 
 
-x_lower <- c(lis_m$`Age-range from`, tail(lis_m$`to [Days]`, 1))
-y_lower <- c(lis_m$`2.5% Percentil`, tail(lis_m$`2.5% Percentil`, 1))
+x_lower <- c(lis_f$`Age-range from`, tail(lis_f$`to [Days]`, 1))
+y_lower <- c(lis_f$`2.5% Percentil`, tail(lis_f$`2.5% Percentil`, 1))
 
 segments(x_lower[-length(x_lower)],y_lower[-length(x_lower)],x_lower[-1],y_lower[-length(x_lower)], col = "red")
 lowerlimit <- data.frame(x = x_lower, y = y_lower)
 
-x_upper <- c(lis_m$`Age-range from`, tail(lis_m$`to [Days]`, 1))
-y_upper <- c(lis_m$`97.5% Percentil`, tail(lis_m$`97.5% Percentil`, 1))
+x_upper <- c(lis_f$`Age-range from`, tail(lis_f$`to [Days]`, 1))
+y_upper <- c(lis_f$`97.5% Percentil`, tail(lis_f$`97.5% Percentil`, 1))
 
 segments(x_upper[-length(x_upper)],y_upper[-length(x_upper)],x_upper[-1],y_upper[-length(x_upper)], col = "red")
 upperlimit <- data.frame(x = x_upper, y = y_upper)
