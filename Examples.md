@@ -1,5 +1,10 @@
 After running through the Shiny app, the discrete GAMLSS and LMS can be compared to given reference intervals. So help you can use the following code:
 
+
+<img src="https://github.com/SandraKla/AdRI/blob/master/www/shiny_zlog_example_f.png" align="center"/>
+<img src="https://github.com/SandraKla/AdRI/blob/master/www/shiny_zlog_example_m.png" align="center"/>
+
+
 ```bash
 # Example for ALP, please run the Shiny App und make GAMLSS und LMS for ALP (sperated by gender)
 # Edit lis_m and lis_f
