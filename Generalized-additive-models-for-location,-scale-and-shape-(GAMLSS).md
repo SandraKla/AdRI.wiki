@@ -37,6 +37,9 @@ After fitting the GAMLSS models, the residuals can be calculated. For detecting 
 The predicted GAMLSS and [LMS](https://github.com/SandraKla/AdRI/wiki/LMS) models can be used to make discrete models, the zlog of the upper/lower Reference Intervals is calculated  and divides the ages when the threshold is reached. This age-groups are used to calculate the percentiles, to make it easy to save the reference intervals in the Laboratory Information Systems (LIS).
 
 <img src="https://github.com/SandraKla/AdRI/blob/master/www/shiny_discrete.png" align="center"/>
+
+The data can be downloaded in a suitable form for the Shiny app [Zlog_AdRI](https://github.com/SandraKla/Zlog_AdRI):
+
 <img src="https://github.com/SandraKla/AdRI/blob/master/www/shiny_zlog.png" align="center"/>
 
 The models can be compared to the following metrics:
