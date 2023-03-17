@@ -7,6 +7,7 @@ After running through the Shiny app, the discrete GAMLSS and LMS can be compared
 
 ```bash
 # Example for ALP, please run the Shiny App und make GAMLSS und LMS for ALP (sperated by gender)
+# Deviation as max zlog value for the discrete Percentiles: = 2.25
 # Edit lis_m and lis_f
 
 plot(value~age_days, data=data_analyte, pch = 20, cex = 1, col = "grey", xlab = "Age [Days]",
