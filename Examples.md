@@ -1,10 +1,5 @@
 After running through the Shiny app, the discrete GAMLSS and LMS can be compared to given reference intervals. So help you can use the following code:
 
-
-<img src="https://github.com/SandraKla/AdRI/blob/master/www/shiny_zlog_example_f.png" align="center"/>
-<img src="https://github.com/SandraKla/AdRI/blob/master/www/shiny_zlog_example_m.png" align="center"/>
-
-
 ```bash
 # Example for ALP, please run the Shiny App und make GAMLSS und LMS for ALP (sperated by gender)
 # Deviation as max zlog value for the discrete Percentiles: = 2.25
@@ -71,6 +66,10 @@ for (i in 1: (nrow(lowerlimit)-1)){
   }
 }
 
+```
+<img src="https://github.com/SandraKla/AdRI/blob/master/www/shiny_zlog_example_m.png" align="center"/>
+
+```bash
 lis_f <- data.frame("Age-range from" = c(0, 15, 365, 10*365, 13*365, 15*365, 17*365), 
                     "to [Days]" = c(14, 365, 10*365, 13*365, 15*365, 17*365, 19*365), 
                     "Age from" = c(0, 15/365, 1, 10, 13, 15, 17), 
@@ -103,3 +102,5 @@ for (i in 1: (nrow(lowerlimit)-1)){
   }
 }
 ```
+
+<img src="https://github.com/SandraKla/AdRI/blob/master/www/shiny_zlog_example_f.png" align="center"/>
