@@ -1,4 +1,4 @@
-Generalized additive models for location, scale and shape (GAMLSS) are distributional regression models, where all the parameters of the assumed distribution for the response can be modeled as additive functions of the explanatory variables. The GAMLSS models can be created with various distributions and different additive terms for smoothing. They are parametric, in that they require a parametric distribution assumption for the response variable, and semiparametric in the sense that the modelling of the parameters involve non-parametric smoothing functions. The models create different functions, g stands for link-functions and h for the smooth methods for each parameter (µ = mean, σ = standard deviation, ν = skewness, τ = kurtosis):
+Generalized additive models for location, scale and shape (GAMLSS) are distributional regression models, where all the parameters of the assumed distribution for the response can be modeled as additive functions of the explanatory variables. GAMLSS can be created with various distributions and different additive terms for smoothing. They are parametric, in that they require a parametric distribution assumption for the response variable, and semiparametric in the sense that the modelling of the parameters involve non-parametric smoothing functions. The models create different functions, g stands for link-functions and h for the smooth methods for each parameter (µ = mean, σ = standard deviation, ν = skewness, τ = kurtosis):
 
 ```bash
 `g1(µ) = h1(µ)`
@@ -7,7 +7,7 @@ Generalized additive models for location, scale and shape (GAMLSS) are distribut
 `g4(τ) = h4(τ)`
 ```
 
-The following distributions can be used for the GAMLSS models:
+The following distributions can be used for the GAMLSS:
 
 * Normal Distribution (`NO`) 
 * Log-Normal Distribution (`LOGNO`)
@@ -30,7 +30,7 @@ Hyperparameter:
 * Algorithm of Rigby & Stasinopoulos (RS)
 * Neural Network: µ = 4 Hidden Layers, σ = 3 Hidden Layers, ν = 1 Hidden Layer, τ = 1 Hidden Layer, all decay=0.1
 
-After fitting the GAMLSS models, the residuals can be calculated. For detecting possible outliers the residuals bigger than the given threshold or smaller than the negative threshold are deleted (**WARNING!** This must not be equal to the real outliers of the dataset!). With this data the models are refitted and the data can be downloaded as CSV. 
+After fitting the GAMLSS, the residuals can be calculated. For detecting possible outliers the residuals bigger than the given threshold or smaller than the negative threshold are deleted (**WARNING!** This must not be equal to the real outliers of the dataset!). With this data the models are refitted and the data can be downloaded as CSV. 
 
 <img src="https://github.com/SandraKla/AdRI/blob/master/www/shiny_residuals.png" align="center"/>
 
