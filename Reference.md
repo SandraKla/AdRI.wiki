@@ -18,6 +18,10 @@ Stasinopoulos, Dm & Rigby, Robert & Heller, Gillian & Voudouris, Vlasios & De Ba
 
 Stasinopoulos, Dm & Rigby, Robert. (2007). Generalized additive models for Location Scale and Shape (GAMLSS) in R. Journal of Statistical Software. 23. [10.18637/jss.v023.i07](https://doi.org/10.18637/jss.v023.i07). 
 
+## GAMLSS & RI
+
+Klawitter, S. & Kacprowski, T. (2023). A visualization tool for continuous reference intervals based on GAMLSS. Journal of Laboratory Medicine. https://doi.org/10.1515/labmed-2023-0033
+
 ## zlog
 
 Hoffmann, G., Klawonn, F., Lichtinghagen, R. & Orth, M. (2017). The zlog value as a basis for the standardization of laboratory results. LaboratoriumsMedizin, 41(s1), 20170135. [10.1515/labmed-2017-0135](https://doi.org/10.1515/labmed-2017-0135)
