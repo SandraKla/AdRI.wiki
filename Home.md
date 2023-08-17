@@ -46,13 +46,9 @@ All required packages are downloaded when starting this app or imported if they 
 
 ## Contact
 
-## Contact
-
 You are welcome to:
 - Submit suggestions and Bugs at: https://github.com/SandraKla/AdRI/issues
 - Make a pull request on: https://github.com/SandraKla/AdRI/pulls
 - Write an Email with any questions and problems to: s.klawitter@ostfalia.de
-
-For more information use the [Wiki](https://github.com/SandraKla/AdRI/wiki)!
 
 Link to the publication: [A visualization tool for continuous reference intervals based on GAMLSS](https://www.degruyter.com/document/doi/10.1515/labmed-2023-0033/html)
